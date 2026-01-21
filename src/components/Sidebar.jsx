@@ -26,7 +26,7 @@ const Sidebar = ({ onNavigate, currentPage }) => {
         
         {/* LINK 1 (External) */}
         <a 
-          href="https://docs.google.com/document/d/1gIvcNiyl2H4qLbGStKFXnvPUhjDXLAU9uhhkYeSlLD0/edit?tab=t.t3mqkk2rewzt#heading=h.g15xdmfodqqh" 
+          href="https://docs.google.com/document/d/14Eih-CP6AKyjTEGNBXoYEL9wQE4bIaedmlsv1Rl8TNo/edit?pli=1&tab=t.0" 
           target="_blank" 
           rel="noopener noreferrer"
           className="custom-nav-link text-decoration-none d-flex align-items-center"
